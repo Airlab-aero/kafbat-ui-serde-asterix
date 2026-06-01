@@ -1,5 +1,5 @@
 {
-  "generated": "2026-05-11T06:01:04.594394+00:00",
+  "generated": "2026-06-01T09:16:55.953222+00:00",
   "source": "https://github.com/zoranbosnjak/asterix-specs",
   "specs": [
     {
@@ -136,6 +136,14 @@
       "name": "Independent Non-Cooperative Surveillance System Target Reports",
       "date": "2021-03-19",
       "file": "cat015/1.1.json",
+      "latest": false
+    },
+    {
+      "category": 15,
+      "edition": "1.2",
+      "name": "Independent Non-Cooperative Surveillance System Target Reports",
+      "date": "2024-05-01",
+      "file": "cat015/1.2.json",
       "latest": true
     },
     {
@@ -204,6 +212,38 @@
     },
     {
       "category": 21,
+      "edition": "0.23",
+      "name": "ADS-B Target Reports",
+      "date": "2003-11-01",
+      "file": "cat021/0.23.json",
+      "latest": false
+    },
+    {
+      "category": 21,
+      "edition": "0.24",
+      "name": "ADS-B Target Reports",
+      "date": "2004-10-01",
+      "file": "cat021/0.24.json",
+      "latest": false
+    },
+    {
+      "category": 21,
+      "edition": "0.25",
+      "name": "ADS-B Target Reports",
+      "date": "2005-03-01",
+      "file": "cat021/0.25.json",
+      "latest": false
+    },
+    {
+      "category": 21,
+      "edition": "0.26",
+      "name": "ADS-B Target Reports",
+      "date": "2005-06-27",
+      "file": "cat021/0.26.json",
+      "latest": false
+    },
+    {
+      "category": 21,
       "edition": "2.1",
       "name": "ADS-B Target Reports",
       "date": "2011-05-01",
@@ -212,10 +252,34 @@
     },
     {
       "category": 21,
+      "edition": "2.2",
+      "name": "ADS-B Target Reports",
+      "date": "2014-08-07",
+      "file": "cat021/2.2.json",
+      "latest": false
+    },
+    {
+      "category": 21,
+      "edition": "2.3",
+      "name": "ADS-B Target Reports",
+      "date": "2015-01-06",
+      "file": "cat021/2.3.json",
+      "latest": false
+    },
+    {
+      "category": 21,
       "edition": "2.4",
       "name": "ADS-B Target Reports",
       "date": "2015-06-15",
       "file": "cat021/2.4.json",
+      "latest": false
+    },
+    {
+      "category": 21,
+      "edition": "2.5",
+      "name": "ADS-B Target Reports",
+      "date": "2021-02-18",
+      "file": "cat021/2.5.json",
       "latest": false
     },
     {
@@ -353,6 +417,22 @@
       "date": "2024-07-01",
       "file": "cat048/1.32.json",
       "latest": true
+    },
+    {
+      "category": 62,
+      "edition": "1.16",
+      "name": "SDPS Track Messages",
+      "date": "2012-03-01",
+      "file": "cat062/1.16.json",
+      "latest": false
+    },
+    {
+      "category": 62,
+      "edition": "1.17",
+      "name": "SDPS Track Messages",
+      "date": "2014-12-01",
+      "file": "cat062/1.17.json",
+      "latest": false
     },
     {
       "category": 62,
