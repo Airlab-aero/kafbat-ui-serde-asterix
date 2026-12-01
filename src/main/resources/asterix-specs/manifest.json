@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01T10:57:06.288368+00:00",
+  "generated": "2026-12-01T22:07:17.841563+00:00",
   "source": "https://github.com/zoranbosnjak/asterix-specs",
   "specs": [
     {
@@ -422,7 +422,7 @@
       "category": 62,
       "edition": "1.16",
       "name": "SDPS Track Messages",
-      "date": "2012-03-01",
+      "date": "2012-07-01",
       "file": "cat062/1.16.json",
       "latest": false
     },
@@ -446,7 +446,7 @@
       "category": 62,
       "edition": "1.19",
       "name": "SDPS Track Messages",
-      "date": "2020-11-04",
+      "date": "2020-12-11",
       "file": "cat062/1.19.json",
       "latest": false
     },

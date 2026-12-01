@@ -100,7 +100,7 @@
                   "3": "Finished, the request has been accepted and successfully processed",
                   "4": "Delayed, the request processing is temporarily delayed but the request is still valid",
                   "5": "In Progress, the request is being successfully processed",
-                  "6": "In Progress, the request is being successfully processed"
+                  "6": "Invalid Result"
                 }
               }
             }
@@ -673,13 +673,8 @@
               "type": "Element",
               "size": 7,
               "content": {
-                "type": "Table",
-                "values": {
-                  "0": "The CQF calculation method is not supported",
-                  "1": "The CQF is minimum",
-                  "126": "The CQF is maximum",
-                  "127": "The CQF is undefined according to the calculation method"
-                }
+                "type": "Integer",
+                "signed": false
               }
             }
           }

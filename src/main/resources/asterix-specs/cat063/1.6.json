@@ -341,7 +341,7 @@
           {
             "type": "Item",
             "name": "SRG",
-            "title": "Mode S Range Gain",
+            "title": "SSR / Mode S Range Gain",
             "rule": {
               "type": "Element",
               "size": 16,
@@ -356,7 +356,7 @@
           {
             "type": "Item",
             "name": "SRB",
-            "title": "Mode S Range Bias",
+            "title": "SSR / Mode S Range Bias",
             "rule": {
               "type": "Element",
               "size": 16,

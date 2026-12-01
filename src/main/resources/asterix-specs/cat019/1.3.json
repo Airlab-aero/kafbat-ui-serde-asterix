@@ -413,13 +413,16 @@
     "I553": {
       "title": "Reference Transponder Detailed Status",
       "rule": {
-        "type": "Extended",
-        "groups": [
-          [
+        "type": "Repetitive",
+        "repSize": 0,
+        "fxMode": true,
+        "rule": {
+          "type": "Group",
+          "items": [
             {
               "type": "Item",
-              "name": "REFTR1",
-              "title": "Ref Trans 1 Status",
+              "name": "REFTRA",
+              "title": "Status of Reference Transponder 2n-1",
               "rule": {
                 "type": "Element",
                 "size": 2,
@@ -439,52 +442,8 @@
             },
             {
               "type": "Item",
-              "name": "REFTR2",
-              "title": "Ref Trans 2 Status",
-              "rule": {
-                "type": "Element",
-                "size": 2,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "1": "Warning",
-                    "2": "Faulted",
-                    "3": "Good"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Spare",
-              "size": 1
-            }
-          ],
-          [
-            {
-              "type": "Item",
-              "name": "REFTR3",
-              "title": "Ref Trans 3 Status",
-              "rule": {
-                "type": "Element",
-                "size": 2,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "1": "Warning",
-                    "2": "Faulted",
-                    "3": "Good"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Spare",
-              "size": 2
-            },
-            {
-              "type": "Item",
-              "name": "REFTR4",
-              "title": "Ref Trans 4 Status",
+              "name": "REFTRB",
+              "title": "Status of Reference Transponder 2n",
               "rule": {
                 "type": "Element",
                 "size": 2,
@@ -503,7 +462,7 @@
               "size": 1
             }
           ]
-        ]
+        }
       }
     },
     "I600": {

@@ -380,7 +380,7 @@
           [
             {
               "type": "Item",
-              "name": "ACASVX",
+              "name": "ACASXV",
               "title": "ACAS Extended Version",
               "rule": {
                 "type": "Group",
@@ -388,15 +388,15 @@
                   {
                     "type": "Item",
                     "name": "EP",
-                    "title": "ACASVX Element Populated Bit",
+                    "title": "ACASXV Element Populated Bit",
                     "rule": {
                       "type": "Element",
                       "size": 1,
                       "content": {
                         "type": "Table",
                         "values": {
-                          "0": "ACASVX not populated",
-                          "1": "ACASVX populated"
+                          "0": "ACASXV not populated",
+                          "1": "ACASXV populated"
                         }
                       }
                     }

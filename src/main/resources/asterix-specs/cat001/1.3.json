@@ -170,7 +170,7 @@
             {
               "type": "Item",
               "name": "DS1DS2",
-              "title": "Radar Detection in Last Antenna Scan",
+              "title": "",
               "rule": {
                 "type": "Element",
                 "size": 2,

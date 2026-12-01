@@ -1883,7 +1883,7 @@
               "size": 24,
               "content": {
                 "type": "Quantity",
-                "signed": false,
+                "signed": true,
                 "lsb": 0.0078125,
                 "unit": "s"
               }
@@ -1915,7 +1915,7 @@
                   {
                     "type": "Item",
                     "name": "GATOAT",
-                    "title": "Identification of Conflict Categories Definition Table",
+                    "title": "",
                     "rule": {
                       "type": "Element",
                       "size": 2,
@@ -2093,7 +2093,7 @@
               "size": 16,
               "content": {
                 "type": "Quantity",
-                "signed": false,
+                "signed": true,
                 "lsb": 0.25,
                 "unit": "FL"
               }
@@ -2266,7 +2266,7 @@
               "size": 24,
               "content": {
                 "type": "Quantity",
-                "signed": false,
+                "signed": true,
                 "lsb": 0.0078125,
                 "unit": "s"
               }
@@ -2298,7 +2298,7 @@
                   {
                     "type": "Item",
                     "name": "GATOAT",
-                    "title": "Identification of Conflict Categories Definition Table",
+                    "title": "",
                     "rule": {
                       "type": "Element",
                       "size": 2,
@@ -2476,7 +2476,7 @@
               "size": 16,
               "content": {
                 "type": "Quantity",
-                "signed": false,
+                "signed": true,
                 "lsb": 0.25,
                 "unit": "FL"
               }

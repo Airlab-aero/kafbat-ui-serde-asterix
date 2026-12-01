@@ -133,7 +133,7 @@
             {
               "type": "Item",
               "name": "NOGO",
-              "title": "",
+              "title": "Operational Release Status of the Data",
               "rule": {
                 "type": "Element",
                 "size": 1,
@@ -149,7 +149,7 @@
             {
               "type": "Item",
               "name": "OPS",
-              "title": "",
+              "title": "Operational Service Mode",
               "rule": {
                 "type": "Element",
                 "size": 2,
@@ -167,7 +167,7 @@
             {
               "type": "Item",
               "name": "SSTAT",
-              "title": "",
+              "title": "System and Service State",
               "rule": {
                 "type": "Element",
                 "size": 4,
@@ -203,7 +203,7 @@
             {
               "type": "Item",
               "name": "SYSTAT",
-              "title": "",
+              "title": "System Status",
               "rule": {
                 "type": "Element",
                 "size": 3,
@@ -225,7 +225,7 @@
             {
               "type": "Item",
               "name": "SESTAT",
-              "title": "",
+              "title": "Service Performance Status",
               "rule": {
                 "type": "Element",
                 "size": 3,
@@ -999,7 +999,7 @@
               "content": {
                 "type": "Quantity",
                 "signed": true,
-                "lsb": 4.190951585769653e-08,
+                "lsb": 8.381903171539307e-08,
                 "unit": "°"
               }
             }

@@ -690,17 +690,17 @@
                 "type": "Table",
                 "values": {
                   "3": "Reserved",
-                  "2": "TOMRp whole seconds = (I021/075) Whole seconds - 1",
-                  "1": "TOMRp whole seconds = (I021/075) Whole seconds + 1",
-                  "0": "TOMRp whole seconds = (I021/075) Whole seconds"
+                  "2": "TOMRv whole seconds = (I021/075) Whole seconds - 1",
+                  "1": "TOMRv whole seconds = (I021/075) Whole seconds + 1",
+                  "0": "TOMRv whole seconds = (I021/075) Whole seconds"
                 }
               }
             }
           },
           {
             "type": "Item",
-            "name": "TOMRP",
-            "title": "Fractional Part of the Time of Message Reception for Position in the Ground Station",
+            "name": "TOMRV",
+            "title": "Fractional Part of the Time of Message Reception for Velocity in the Ground Station",
             "rule": {
               "type": "Element",
               "size": 30,
@@ -785,7 +785,7 @@
             {
               "type": "Item",
               "name": "SIL",
-              "title": "Surveillance (version 1) or Source (version 2) Integrity Level",
+              "title": "Surveillance (Version 1) or Source (Version 2 or Higher) Integrity Level",
               "rule": {
                 "type": "Element",
                 "size": 2,
@@ -831,7 +831,7 @@
             {
               "type": "Item",
               "name": "SDA",
-              "title": "Horizontal Position System Design Assurance Level (as Defined in Version 2)",
+              "title": "Horizontal Position System Design Assurance Level (as Defined in Version 2 or Higher)",
               "rule": {
                 "type": "Element",
                 "size": 2,
@@ -1930,7 +1930,7 @@
           {
             "type": "Item",
             "name": "TYP",
-            "title": "Message Type (= 28 for 1090 ES, Version 2)",
+            "title": "Message Type (= 28 for 1090 ES, Version 2 or Higher)",
             "rule": {
               "type": "Element",
               "size": 5,
@@ -1942,7 +1942,7 @@
           {
             "type": "Item",
             "name": "STYP",
-            "title": "Message Sub-type (= 2 for 1090 ES, Version 2)",
+            "title": "Message Sub-type (= 2 for 1090 ES, Version 2 or Higher)",
             "rule": {
               "type": "Element",
               "size": 3,

@@ -512,7 +512,7 @@
           {
             "type": "Item",
             "name": "Y",
-            "title": "X-Component",
+            "title": "Y-Component",
             "rule": {
               "type": "Element",
               "size": 16,

@@ -169,9 +169,12 @@
     "I050": {
       "title": "Composed Track Number",
       "rule": {
-        "type": "Extended",
-        "groups": [
-          [
+        "type": "Repetitive",
+        "repSize": 0,
+        "fxMode": true,
+        "rule": {
+          "type": "Group",
+          "items": [
             {
               "type": "Item",
               "name": "SUI",
@@ -199,7 +202,7 @@
               }
             }
           ]
-        ]
+        }
       }
     },
     "I060": {

@@ -285,7 +285,7 @@
         "items": [
           {
             "type": "Spare",
-            "size": 1
+            "size": 4
           },
           {
             "type": "Item",
@@ -293,7 +293,7 @@
             "title": "Fusion Track Number",
             "rule": {
               "type": "Element",
-              "size": 15,
+              "size": 12,
               "content": {
                 "type": "Raw"
               }
@@ -488,7 +488,7 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "End of Data Item",
+                    "0": "Default value",
                     "1": "Military Identification present in the last report received from a sensor capable of decoding this data"
                   }
                 }
@@ -579,6 +579,108 @@
             {
               "type": "Spare",
               "size": 2
+            }
+          ],
+          [
+            {
+              "type": "Spare",
+              "size": 1
+            },
+            {
+              "type": "Item",
+              "name": "PSR",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Age of the last received PSR track update is higher than system dependent threshold"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "SSR",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Age of the last received SSR track update is higher than system dependent threshold"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "MDS",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Age of the last received Mode S track update is higher than system dependent threshold"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "ADS",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Age of the last received ADS track update is higher than system dependent threshold"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "SUC",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Special Used Code (Mode A codes to be defined in the system to mark a track with special interest)"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "AAC",
+              "title": "",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "Default value",
+                    "1": "Assigned Mode A Code Conflict (same individual Mode A Code assigned to another track)"
+                  }
+                }
+              }
             }
           ]
         ]
@@ -1473,7 +1575,8 @@
                     "type": "Element",
                     "size": 27,
                     "content": {
-                      "type": "Raw"
+                      "type": "Integer",
+                      "signed": false
                     }
                   }
                 }
@@ -1957,7 +2060,7 @@
                     "size": 16,
                     "content": {
                       "type": "Quantity",
-                      "signed": true,
+                      "signed": false,
                       "lsb": 8.381903171539307e-08,
                       "unit": "°"
                     }
@@ -1972,7 +2075,7 @@
                     "size": 16,
                     "content": {
                       "type": "Quantity",
-                      "signed": true,
+                      "signed": false,
                       "lsb": 8.381903171539307e-08,
                       "unit": "°"
                     }
@@ -1990,7 +2093,7 @@
               "size": 16,
               "content": {
                 "type": "Quantity",
-                "signed": true,
+                "signed": false,
                 "lsb": 0.5,
                 "unit": "m"
               }
@@ -2042,10 +2145,10 @@
             "title": "Estimated Accuracy Of Rate Of Climb / Descent",
             "rule": {
               "type": "Element",
-              "size": 16,
+              "size": 8,
               "content": {
                 "type": "Quantity",
-                "signed": true,
+                "signed": false,
                 "lsb": 0.1,
                 "unit": "m/s"
               }

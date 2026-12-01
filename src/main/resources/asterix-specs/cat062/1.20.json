@@ -2505,7 +2505,7 @@
                       "type": "Table",
                       "values": {
                         "0": "Mode 3/A code as derived from the reply of the transponder",
-                        "1": "Mode 3/A code as provided by a sensor local tracker"
+                        "1": "Smoothed Mode 3/A code as provided by a sensor local tracker"
                       }
                     }
                   }
@@ -2586,7 +2586,7 @@
                       "type": "Table",
                       "values": {
                         "0": "Report from target transponder",
-                        "1": "Report from field monitor (item transponder)"
+                        "1": "Report from field monitor (fixed transponder)"
                       }
                     }
                   }

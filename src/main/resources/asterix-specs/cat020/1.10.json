@@ -85,8 +85,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "Non-Mode S 1090MHz multilateration",
-                    "1": "No Non-Mode S 1090MHz multilat"
+                    "1": "Non-Mode S 1090MHz multilateration",
+                    "0": "No Non-Mode S 1090MHz multilat"
                   }
                 }
               }
@@ -101,8 +101,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "Mode-S 1090 MHz multilateration",
-                    "1": "No Mode-S 1090 MHz multilateration"
+                    "1": "Mode-S 1090 MHz multilateration",
+                    "0": "No Mode-S 1090 MHz multilateration"
                   }
                 }
               }
@@ -117,8 +117,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "HF multilateration",
-                    "1": "No HF multilateration"
+                    "1": "HF multilateration",
+                    "0": "No HF multilateration"
                   }
                 }
               }
@@ -133,8 +133,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "VDL Mode 4 multilateration",
-                    "1": "No VDL Mode 4 multilateration"
+                    "1": "VDL Mode 4 multilateration",
+                    "0": "No VDL Mode 4 multilateration"
                   }
                 }
               }
@@ -149,8 +149,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "UAT multilateration",
-                    "1": "No UAT multilateration"
+                    "1": "UAT multilateration",
+                    "0": "No UAT multilateration"
                   }
                 }
               }
@@ -165,8 +165,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "DME/TACAN multilateration",
-                    "1": "No DME/TACAN multilateration"
+                    "1": "DME/TACAN multilateration",
+                    "0": "No DME/TACAN multilateration"
                   }
                 }
               }
@@ -181,8 +181,8 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "Other Technology Multilateration",
-                    "1": "No Other Technology Multilateration"
+                    "1": "Other Technology Multilateration",
+                    "0": "No Other Technology Multilateration"
                   }
                 }
               }
@@ -200,7 +200,7 @@
                   "type": "Table",
                   "values": {
                     "0": "Report from target transponder",
-                    "1": "Report from field monitor (element transponder)"
+                    "1": "Report from field monitor (fixed transponder)"
                   }
                 }
               }
@@ -912,8 +912,8 @@
               "content": {
                 "type": "Table",
                 "values": {
-                  "0": "High quality pulse B2",
-                  "1": "Low quality pulse B2"
+                  "0": "High quality pulse D2",
+                  "1": "Low quality pulse D2"
                 }
               }
             }
@@ -1545,96 +1545,16 @@
           "items": [
             {
               "type": "Item",
-              "name": "BIT1",
-              "title": "TU1/RU1 Contribution",
+              "name": "BIT8",
+              "title": "TU8/RU8 Contribution",
               "rule": {
                 "type": "Element",
                 "size": 1,
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "TU1/RU1 has NOT contributed to the target detection",
-                    "1": "TU1/RU1 has contributed to the target detection"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Item",
-              "name": "BIT2",
-              "title": "TU2/RU2 Contribution",
-              "rule": {
-                "type": "Element",
-                "size": 1,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "0": "TU2/RU2 has NOT contributed to the target detection",
-                    "1": "TU2/RU2 has contributed to the target detection"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Item",
-              "name": "BIT3",
-              "title": "TU3/RU3 Contribution",
-              "rule": {
-                "type": "Element",
-                "size": 1,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "0": "TU3/RU3 has NOT contributed to the target detection",
-                    "1": "TU3/RU3 has contributed to the target detection"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Item",
-              "name": "BIT4",
-              "title": "TU4/RU4 Contribution",
-              "rule": {
-                "type": "Element",
-                "size": 1,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "0": "TU4/RU4 has NOT contributed to the target detection",
-                    "1": "TU4/RU4 has contributed to the target detection"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Item",
-              "name": "BIT5",
-              "title": "TU5/RU5 Contribution",
-              "rule": {
-                "type": "Element",
-                "size": 1,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "0": "TU5/RU5 has NOT contributed to the target detection",
-                    "1": "TU5/RU5 has contributed to the target detection"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Item",
-              "name": "BIT6",
-              "title": "TU6/RU6 Contribution",
-              "rule": {
-                "type": "Element",
-                "size": 1,
-                "content": {
-                  "type": "Table",
-                  "values": {
-                    "0": "TU6/RU6 has NOT contributed to the target detection",
-                    "1": "TU6/RU6 has contributed to the target detection"
+                    "0": "TU8/RU8 has NOT contributed to the target detection",
+                    "1": "TU8/RU8 has contributed to the target detection"
                   }
                 }
               }
@@ -1657,16 +1577,96 @@
             },
             {
               "type": "Item",
-              "name": "BIT8",
-              "title": "TU8/RU8 Contribution",
+              "name": "BIT6",
+              "title": "TU6/RU6 Contribution",
               "rule": {
                 "type": "Element",
                 "size": 1,
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "TU8/RU8 has NOT contributed to the target detection",
-                    "1": "TU8/RU8 has contributed to the target detection"
+                    "0": "TU6/RU6 has NOT contributed to the target detection",
+                    "1": "TU6/RU6 has contributed to the target detection"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "BIT5",
+              "title": "TU5/RU5 Contribution",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "TU5/RU5 has NOT contributed to the target detection",
+                    "1": "TU5/RU5 has contributed to the target detection"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "BIT4",
+              "title": "TU4/RU4 Contribution",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "TU4/RU4 has NOT contributed to the target detection",
+                    "1": "TU4/RU4 has contributed to the target detection"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "BIT3",
+              "title": "TU3/RU3 Contribution",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "TU3/RU3 has NOT contributed to the target detection",
+                    "1": "TU3/RU3 has contributed to the target detection"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "BIT2",
+              "title": "TU2/RU2 Contribution",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "TU2/RU2 has NOT contributed to the target detection",
+                    "1": "TU2/RU2 has contributed to the target detection"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Item",
+              "name": "BIT1",
+              "title": "TU1/RU1 Contribution",
+              "rule": {
+                "type": "Element",
+                "size": 1,
+                "content": {
+                  "type": "Table",
+                  "values": {
+                    "0": "TU1/RU1 has NOT contributed to the target detection",
+                    "1": "TU1/RU1 has contributed to the target detection"
                   }
                 }
               }

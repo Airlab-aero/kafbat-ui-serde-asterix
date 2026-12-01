@@ -330,7 +330,7 @@
             {
               "type": "Item",
               "name": "R",
-              "title": "Reduction Step in Use By Radar  Concerned",
+              "title": "Reduction Step in Use By Radar Concerned",
               "rule": {
                 "type": "Element",
                 "size": 3,

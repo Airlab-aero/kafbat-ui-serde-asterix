@@ -832,7 +832,7 @@
               "content": {
                 "type": "Quantity",
                 "signed": true,
-                "lsb": 0.0625,
+                "lsb": 0.25,
                 "unit": "m/s"
               }
             }
@@ -847,7 +847,7 @@
               "content": {
                 "type": "Quantity",
                 "signed": true,
-                "lsb": 0.0625,
+                "lsb": 0.25,
                 "unit": "m/s"
               }
             }
@@ -870,7 +870,7 @@
               "content": {
                 "type": "Quantity",
                 "signed": true,
-                "lsb": 0.0625,
+                "lsb": 0.25,
                 "unit": "m/s²"
               }
             }
@@ -885,7 +885,7 @@
               "content": {
                 "type": "Quantity",
                 "signed": true,
-                "lsb": 0.0625,
+                "lsb": 0.25,
                 "unit": "m/s²"
               }
             }
@@ -1214,7 +1214,7 @@
                 "type": "Quantity",
                 "signed": true,
                 "lsb": 0.25,
-                "unit": "m"
+                "unit": "m²"
               }
             }
           }

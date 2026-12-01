@@ -1313,7 +1313,7 @@
                 },
                 {
                   "type": "Item",
-                  "name": "COAYHPY",
+                  "name": "COHAYHPY",
                   "title": "",
                   "rule": {
                     "type": "Element",
@@ -1601,7 +1601,7 @@
       }
     },
     "I605": {
-      "title": "Vertical Velocity Information",
+      "title": "Vertical Acceleration Information",
       "rule": {
         "type": "Compound",
         "items": [
@@ -2211,7 +2211,7 @@
           },
           {
             "type": "Item",
-            "name": "SDASZ",
+            "name": "SDAZ",
             "title": "Standard Deviation of Azimuth",
             "rule": {
               "type": "Element",
@@ -2235,7 +2235,7 @@
                 "type": "Quantity",
                 "signed": true,
                 "lsb": 0.00274658203125,
-                "unit": "°"
+                "unit": "°/s"
               }
             }
           },
@@ -2257,7 +2257,7 @@
                       "type": "Quantity",
                       "signed": false,
                       "lsb": 0.0006866455078125,
-                      "unit": "°"
+                      "unit": "°/s"
                     }
                   }
                 },

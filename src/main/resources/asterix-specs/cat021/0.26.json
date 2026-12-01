@@ -233,8 +233,8 @@
               "content": {
                 "type": "Table",
                 "values": {
-                  "0": "Equipment capable to provide Selected Altitude",
-                  "1": "Equipment not capable to provide Selected Altitude"
+                  "0": "Equipment not capable to provide Selected Altitude",
+                  "1": "Equipment capable to provide Selected Altitude"
                 }
               }
             }
@@ -459,10 +459,8 @@
               "type": "Element",
               "size": 4,
               "content": {
-                "type": "Quantity",
-                "signed": true,
-                "lsb": 1.0,
-                "unit": ""
+                "type": "Integer",
+                "signed": false
               }
             }
           }

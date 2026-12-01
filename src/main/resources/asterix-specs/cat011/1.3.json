@@ -285,7 +285,7 @@
         "items": [
           {
             "type": "Spare",
-            "size": 1
+            "size": 4
           },
           {
             "type": "Item",
@@ -293,7 +293,7 @@
             "title": "Fusion Track Number",
             "rule": {
               "type": "Element",
-              "size": 15,
+              "size": 12,
               "content": {
                 "type": "Raw"
               }
@@ -488,7 +488,7 @@
                 "content": {
                   "type": "Table",
                   "values": {
-                    "0": "End of Data Item",
+                    "0": "Default value",
                     "1": "Military Identification present in the last report received from a sensor capable of decoding this data"
                   }
                 }
@@ -1575,7 +1575,8 @@
                     "type": "Element",
                     "size": 27,
                     "content": {
-                      "type": "Raw"
+                      "type": "Integer",
+                      "signed": false
                     }
                   }
                 }
@@ -2059,7 +2060,7 @@
                     "size": 16,
                     "content": {
                       "type": "Quantity",
-                      "signed": true,
+                      "signed": false,
                       "lsb": 8.381903171539307e-08,
                       "unit": "°"
                     }
@@ -2074,7 +2075,7 @@
                     "size": 16,
                     "content": {
                       "type": "Quantity",
-                      "signed": true,
+                      "signed": false,
                       "lsb": 8.381903171539307e-08,
                       "unit": "°"
                     }
@@ -2092,7 +2093,7 @@
               "size": 16,
               "content": {
                 "type": "Quantity",
-                "signed": true,
+                "signed": false,
                 "lsb": 0.5,
                 "unit": "m"
               }
@@ -2144,10 +2145,10 @@
             "title": "Estimated Accuracy Of Rate Of Climb / Descent",
             "rule": {
               "type": "Element",
-              "size": 16,
+              "size": 8,
               "content": {
                 "type": "Quantity",
-                "signed": true,
+                "signed": false,
                 "lsb": 0.1,
                 "unit": "m/s"
               }
